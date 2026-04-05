@@ -1,0 +1,7 @@
+opencv-python>=4.8.0
+numpy>=1.24.0
+depthai>=2.24.0
+pyzbar>=0.1.9
+qrcode[pil]>=7.4.0
+pyserial>=3.5
+wlkatapython>=1.0.0
