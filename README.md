@@ -52,12 +52,15 @@ OAK-D Lite Camera (640×480 BGR, DepthAI v3)
 ## Results
 
 ![Arm performing colour sorting](media/arm_colour_sorting.png)
+
 *WLKATA Mirobot sorting coloured blocks — blue, green, and red cubes visible*
 
 ![OAK-D Lite scanning QR code](media/arm_qr_camera.png)
+
 *OAK-D Lite camera on tripod scanning a printed QR code in the inspection area*
 
 ![Terminal output](media/terminal_output.png)
+
 *Part I complete — engine QR detected, arm executed pick-and-place successfully*
 
 ---
