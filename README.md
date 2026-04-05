@@ -15,7 +15,7 @@ A vision-guided pick-and-place system integrating a WLKATA Mirobot 6-DOF desktop
 
 A pneumatic suction cup end-effector handles all pick-and-place operations. All arm motion uses joint-space control for reliability.
 
-> 🎬 **Demo video:** https://youtu.be/5BIL2JhPSc
+> 🎬 **Demo video:** https://youtu.be/5BIL2J_hPSc?is=rBXbLqDmAbyrnpfc
 
 ---
 
